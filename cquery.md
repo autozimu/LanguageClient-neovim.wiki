@@ -9,7 +9,7 @@
 ## Configuration
 ```vimscript
 let g:LanguageClient_serverCommands = {
-\ 'cpp': ['~/.vim/langservers/cquery', '--language-server']                                                                                                                                                                              
+\ 'cpp': ['cquery', '--language-server']                                                                                                                                                                              
 \ }
 let g:LanguageClient_loadSettings = 1
 ```
