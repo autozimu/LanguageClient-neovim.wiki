@@ -9,7 +9,7 @@
 ## Configuration
 ```vimscript
 let g:LanguageClient_serverCommands = {
-\ 'cpp': ['cquery', '--language-server']                                                                                                                                                                              
+\ 'cpp': ['yourCQueryDirectory/build/app', '--language-server']                                                                                                                                                                              
 \ }
 let g:LanguageClient_loadSettings = 1
 ```
@@ -18,7 +18,8 @@ Add in your project a file under `.vim/settings.json` with this content
 ```
 {
         "initializationOptions": {
-                "cacheDirectory": "/tmp/cquery"
+                "cacheDirectory": "/tmp/cquery",
+		"resourceDirectory": "yourCQueryDirectory/clang_resource_dir"
         }
 }
 ```
