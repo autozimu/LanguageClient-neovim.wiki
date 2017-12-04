@@ -19,7 +19,7 @@ Add in your project a file under `.vim/settings.json` with this content
 {
         "initializationOptions": {
                 "cacheDirectory": "/tmp/cquery",
-		"resourceDirectory": "yourCQueryDirectory/clang_resource_dir"
+		"resourceDirectory": "/absolute/path/yourCQueryDirectory/clang_resource_dir"
         }
 }
 ```
