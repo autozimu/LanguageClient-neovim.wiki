@@ -9,7 +9,7 @@
 ## Configuration
 ```vim
 let g:LanguageClient_serverCommands = {
-\ 'cpp': ['yourCQueryDirectory/build/app', '--language-server']                                                                                                                                                                              
+\ 'cpp': ['yourCQueryDirectory/build/app', '--language-server', '--log-file=/tmp/cq.log']                                                                                                                                                                              
 \ }
 let g:LanguageClient_loadSettings = 1
 " Use an absolute configuration path if you want system-wide settings
