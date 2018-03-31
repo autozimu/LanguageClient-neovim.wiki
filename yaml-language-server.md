@@ -1,6 +1,6 @@
 
 # [Yaml-Language-Server](https://github.com/redhat-developer/yaml-language-server)
-![Alt text](https://i.imgur.com/0FbZzGR.gifv "")
+![Ansible Example](https://raw.githubusercontent.com/hurricanehrndz/nvim/master/doc/imgs/YamlLS-Ansible.gif)
 
 Is an extendable Language Server providing basic yaml validation and code completion for various well known yaml [schemas](http://schemastore.org/api/json/catalog.json), and others such as kubernetes and kedge.
 
