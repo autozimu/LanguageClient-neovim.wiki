@@ -18,7 +18,8 @@ let g:LanguageClient_serverCommands = {
     \ }
 ```
 
-Before starting the lsp, your cwd should be set to the directory of your pom, not the file you are editing.
+Before starting the lsp, your cwd should be set to the directory of your pom, not the file you are editing. 
+>From author. Ideally this should be not be needed. LanguageClient-neovim should be able to automatically find the folder containing `pom.xml` and use it as project root. If this is not the case, please file bug.
 
 This sets the cwd to the directory of the in your window:
 
