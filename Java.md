@@ -14,7 +14,7 @@
 1. Add to your vim config:
     ```
     let g:LanguageClient_serverCommands = {
-        \ 'java': ['jdtls', '-data', {{ your workspace }}, '-Dlog.level=ALL'],
+        \ 'java': ['jdtls', '-Dlog.level=ALL'],
         \ }
     ```
 All folders should be absolute.
