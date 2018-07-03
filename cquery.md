@@ -2,10 +2,6 @@
 
  CQuery is a Low-latency language server for large C++ code-bases, powered by libclang.
 
-## Building
-
- See https://github.com/jacobdufault/cquery#build-cquery
-
 ## Configuration
 ```vim
 let g:LanguageClient_serverCommands = {
