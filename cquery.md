@@ -9,7 +9,7 @@
 ## Configuration
 ```vim
 let g:LanguageClient_serverCommands = {
-\ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', '--log-file=/tmp/cq.log', '--init={ "cacheDirectory": "/var/cquery/" }']                                                                                                                                                                              
+\ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', '--log-file=/tmp/cq.log', '--init={"cacheDirectory":"/var/cquery/"}']                                                                                                                                                                              
 \ }
 " Use an absolute configuration path if you want system-wide settings
 " let g:LanguageClient_settingsPath = '/home/yourusername/.config/nvim/settings.json'
