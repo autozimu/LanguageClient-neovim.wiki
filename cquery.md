@@ -9,22 +9,11 @@
 ## Configuration
 ```vim
 let g:LanguageClient_serverCommands = {
-\ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', '--log-file=/tmp/cq.log']                                                                                                                                                                              
+\ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', '--log-file=/tmp/cq.log', '--init={ "cacheDirectory": "/var/cquery/" }']                                                                                                                                                                              
 \ }
-let g:LanguageClient_loadSettings = 1
 " Use an absolute configuration path if you want system-wide settings
 " let g:LanguageClient_settingsPath = '/home/yourusername/.config/nvim/settings.json'
 ```
-## Workspace configuration
-Add in your project a file under `.vim/settings.json` with this content
-```json
-{
-        "initializationOptions": {
-                "cacheDirectory": "/tmp/cquery"
-        }
-}
-```
-_Change `cacheDirectory` according to your needs_
 
 ## Use with deoplete
 Make sure you have installed the latest versions of deoplete (after `cbcdf10-20171203`) and LanguageClient-neovim (after https://github.com/autozimu/LanguageClient-neovim/pull/193 is merged).
