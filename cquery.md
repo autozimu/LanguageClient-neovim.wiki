@@ -5,7 +5,9 @@
 ## Configuration
 ```vim
 let g:LanguageClient_serverCommands = {
-\ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', '--log-file=/tmp/cq.log', '--init={"cacheDirectory":"/var/cquery/"}']                                                                                                                                                                              
+\ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', 
+\ '--log-file=/tmp/cq.log', 
+\ '--init={"cacheDirectory":"/var/cquery/"}']                                                                                                                                                                              
 \ }
 " Use an absolute configuration path if you want system-wide settings
 " let g:LanguageClient_settingsPath = '/home/yourusername/.config/nvim/settings.json'
@@ -22,3 +24,19 @@ xmap <C-k>     <Plug>(neosnippet_expand_target)
 ```
 
 to your kepmappings. After that you may invoke `<C-k>` to expand and iterate over a completion item.
+
+## Troubleshooting
+
+### Completions are unexpectedly missing
+
+If you notice that certain completion candidates are missing (_e.g._ you know a function exists but you aren't seeing completions for it), try disabling the [`completion.filterAndSort`](https://github.com/cquery-project/cquery/blob/master/src/config.h#L134) configuration option in cquery:
+
+ ```vim
+let g:LanguageClient_serverCommands = {
+\ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', 
+\ '--log-file=/tmp/cq.log', 
+\ '--init={"cacheDirectory":"/var/cquery/", "completion": {"filterAndSort": false}}']                                                                                                                                                                              
+\ }
+```
+
+Completion plugins such as Deoplete already implement filtering/sorting logic, and cquery may omit certain suggestions if the suggestion text already appears in the buffer you're editing.
