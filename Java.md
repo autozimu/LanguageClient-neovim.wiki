@@ -1,7 +1,7 @@
 ## Installation
 
 1. [Install Eclipse JDT Language Server](https://github.com/eclipse/eclipse.jdt.ls#building-from-the-command-line)
-2. Create executable `jdtls` in path, with content:
+2. Create executable `jdtls` in path (e.g., `/usr/local/bin/jdtls`), with content:
 ```sh
 #!/usr/bin/env sh
 
@@ -20,7 +20,7 @@ java \
 3. Add to your vim config:
 ```vim
 let g:LanguageClient_serverCommands = {
-    \ 'java': ['jdtls'],
+    \ 'java': ['/usr/local/bin/jdtls'],
     \ }
 ```
 All folders should be absolute.
