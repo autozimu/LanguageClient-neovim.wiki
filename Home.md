@@ -5,8 +5,6 @@ To enable the language client IDE features in vim, you need
 1) a language server for your language.  
 2) various vim plugins like code completion plugin and key mappings for different functionalities.
 
-1. Usage                                                 *LanguageClientUsage*
-
 Before using of LanguageClient, it is necessary to specify commands that are
 going to be used to start language server. See |LanguageClient_serverCommands|
 for detail. Here is a simple example config: >
