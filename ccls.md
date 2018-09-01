@@ -14,4 +14,4 @@ let g:LanguageClient_serverCommands = {
 You are all set! Many LSP standard operations textDocument/definition textDocument/references textDocument/hover should work out of the box. You may want to customize some behavior, see:
 
 * [wiki/Initialization-options](https://github.com/MaskRay/ccls/wiki/Initialization-options)
-* [wiki/LanguageClient-neovim](https://github.com/MaskRay/ccls/wiki/LanguageClient-neovim). It includes a section introduction [custom cross references](https://github.com/MaskRay/ccls/wiki/LanguageClient-neovim#custom-cross-references).
+* [wiki/LanguageClient-neovim](https://github.com/MaskRay/ccls/wiki/LanguageClient-neovim). It includes a section introducing [custom cross references](https://github.com/MaskRay/ccls/wiki/LanguageClient-neovim#custom-cross-references).
