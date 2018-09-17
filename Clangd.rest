@@ -168,12 +168,12 @@ a significant part of the codebase is changed you would have to rebuild it to
 reflect these changes.
 
 To build the global static index, you can use experimental
-`global-symbol-builder` tool. If have copied the
+`clangd-indexer` tool. If have copied the
 `compile_commands.json` to the source directory, call:
 
 .. code-block:: console
 
-  global-symbol-builder -executor=all-TUs /path/to/project > llvm-index.yaml
+  clangd-indexer -executor=all-TUs /path/to/project > index.yaml
 
 After the index is produced, you can pass it to Clangd via
 ``-yaml-symbol-file``:
@@ -181,7 +181,7 @@ After the index is produced, you can pass it to Clangd via
 .. code-block:: vim
 
   let g:LanguageClient_serverCommands = {
-    \ 'cpp': ['clangd', '-yaml-symbol-file=/path/to/llvm-index.yaml',],
+    \ 'cpp': ['clangd', '-yaml-symbol-file=/path/to/index.yaml',],
     \ }
 
 The global static index infrastructure is experimental, so please be aware that
