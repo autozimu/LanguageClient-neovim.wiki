@@ -1,2 +1,2 @@
-Welcome to the LanguageClient-neovim wiki!
+Welcome 👋 to the LanguageClient-neovim wiki!
 
