@@ -7,6 +7,8 @@
 let g:LanguageClient_serverCommands = {
 \ 'cpp': ['yourCQueryDirectory/build/release/bin/cquery', 
 \ '--log-file=/tmp/cq.log', 
+# set cacheDirectory to /var/cquery may cause permission problem on linux
+# set it to /tmp/cquery/ can fix it
 \ '--init={"cacheDirectory":"/var/cquery/"}']                                                                                                                                                                              
 \ }
 " Use an absolute configuration path if you want system-wide settings
