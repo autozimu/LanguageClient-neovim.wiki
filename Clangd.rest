@@ -86,7 +86,7 @@ After the index is produced, you can pass it to Clangd via
 .. code-block:: vim
 
   let g:LanguageClient_serverCommands = {
-    \ 'cpp': ['clangd', '-yaml-symbol-file=/path/to/index.yaml',],
+    \ 'cpp': ['clangd', '-index-file=/path/to/index.yaml',],
     \ }
 
 The global static index infrastructure is experimental, so please be aware that
