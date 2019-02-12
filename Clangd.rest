@@ -1,4 +1,4 @@
-`Clangd <https://clang.llvm.org/extra/clangd.html)>`_
+`Clangd <https://clang.llvm.org/extra/clangd.html>`_
 =====================================================
 
 Clangd is an implementation of the Language Server Protocol leveraging Clang. Clangd’s goal is to provide language “smartness” features like code completion, find references, etc. for clients such as C/C++ Editors.
