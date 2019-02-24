@@ -20,7 +20,7 @@ java \
 3. Add to your vim config:
 ```vim
 let g:LanguageClient_serverCommands = {
-    \ 'java': ['/usr/local/bin/jdtls'],
+    \ 'java': ['/usr/local/bin/jdtls', '-data', getcwd()],
     \ }
 ```
 All folders should be absolute.
