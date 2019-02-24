@@ -1,6 +1,6 @@
 [ccls](https://github.com/MaskRay/ccls) is a C/C++/ObjC language server supporting cross references, hierarchies, completion and semantic highlighting.
 
-See [Getting-started](https://github.com/MaskRay/ccls/wiki/Getting-started) for build instructions.
+See [wiki/Home](https://github.com/MaskRay/ccls/wiki/Home) for instructions.
 
 Then put these lines to your vimrc:
 ```vim
@@ -13,5 +13,5 @@ let g:LanguageClient_serverCommands = {
 
 You are all set! Many LSP standard operations textDocument/definition textDocument/references textDocument/hover should work out of the box. You may want to customize some behavior, see:
 
-* [wiki/Initialization-options](https://github.com/MaskRay/ccls/wiki/Initialization-options)
+* [wiki/Customization](https://github.com/MaskRay/ccls/wiki/Customization)
 * [wiki/LanguageClient-neovim](https://github.com/MaskRay/ccls/wiki/LanguageClient-neovim). It includes a section introducing [custom cross references](https://github.com/MaskRay/ccls/wiki/LanguageClient-neovim#custom-cross-references).
