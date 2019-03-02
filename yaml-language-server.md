@@ -11,7 +11,7 @@ Before proceeding ensure the following requirements have been met:
 
 ## Installation
 
-At the time of writing the official [Yaml-Language-Server](https://github.com/redhat-developer/yaml-language-server) is not supported by [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim), because of a custom extension to the [LSP](https://langserver.org/). If you wish to know more or track the issue you can follow it at redhat-developer/yaml-language-server#56. So, for this example a [fork](https://github.com/hurricanehrndz/yaml-language-server) of the project will be used.
+At the time of writing the official [Yaml-Language-Server](https://github.com/redhat-developer/yaml-language-server) is not supported by [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim), because of a custom extension to the [LSP](https://langserver.org/). If you wish to know more or track the issue you can follow it at [redhat-developer/yaml-language-server#56](https://github.com/redhat-developer/yaml-language-server#56). So, for this example a [fork](https://github.com/hurricanehrndz/yaml-language-server) of the project will be used.
 
 ```
 npm i -g https://github.com/hurricanehrndz/yaml-language-server
@@ -94,6 +94,5 @@ Now that LanguageServer has been configured with either of the above methods, au
 ## Examples
 * [minimal vim example](https://gist.github.com/hurricanehrndz/fe2f0e0a7829937be556563cce14caac).
 * [Ansible and Yaml full neovim configuration](https://github.com/hurricanehrndz/nvim).
-
 
 
