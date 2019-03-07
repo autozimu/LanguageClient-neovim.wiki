@@ -31,3 +31,12 @@ let g:mucomplete#can_complete = {}
 let g:mucomplete#can_complete.cpp = { 'omni': s:cpp_cond }
 packadd vim-mucomplete
 ```
+
+If it seems that autocompletion is not working correctly under all circumstances (e.g., after `.` or `->`), add this to your configuration:
+
+```vim
+let g:mucomplete#completion_delay = 100
+let g:mucomplete#reopen_immediately = 0
+```
+
+This requires Vim 8.0.0283 compiled with `+timers`.
