@@ -67,7 +67,7 @@ endfunction
 ```
 augroup LanguageClient_config
     autocmd!
-    autocmd LanguageClientStarted call UserName#yaml#SetSchema("default")
+    autocmd User LanguageClientStarted call UserName#yaml#SetSchema("default")
 augroup END
 ```
 * Create the default config for the yaml-language-server `touch ~/.config/nvim/yaml/default.json`.
