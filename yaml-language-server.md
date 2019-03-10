@@ -11,10 +11,8 @@ Before proceeding ensure the following requirements have been met:
 
 ## Installation
 
-At the time of writing the official [Yaml-Language-Server](https://github.com/redhat-developer/yaml-language-server) is not supported by [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim), because of a custom extension to the [LSP](https://langserver.org/). If you wish to know more or track the issue you can follow it at [redhat-developer/yaml-language-server#56](https://github.com/redhat-developer/yaml-language-server/issues/56). So, for this example a [fork](https://github.com/hurricanehrndz/yaml-language-server) of the project will be used.
-
 ```
-npm i -g https://github.com/hurricanehrndz/yaml-language-server
+npm install -g redhat-developer/yaml-language-server
 ```
 
 ## LanguageClient Configuration
@@ -55,10 +53,11 @@ For this method we will create an autload function in your `$VIMCONFIG` director
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 "                        Yaml-Language-Server Helpers                         "
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-function! UserName#yaml#SetSchema(schema)
+function! UserName#yaml#SetSchema()
     if &ft=="yaml"
-        echom "Yaml-Language-Server using " . a:schema . " schema."
-        let config = json_decode(system("cat ~/.config/nvim/yaml/" . a:schema . ".json"))
+        let schema = &filetype
+        echom "Yaml-Language-Server using " . schema . " schema."
+        let config = json_decode(system("cat ~/.config/nvim/yaml/" . schema . ".json"))
         call LanguageClient#Notify('workspace/didChangeConfiguration', { 'settings': config })
     endif
 endfunction
@@ -67,7 +66,7 @@ endfunction
 ```
 augroup LanguageClient_config
     autocmd!
-    autocmd User LanguageClientStarted call UserName#yaml#SetSchema("default")
+    autocmd User LanguageClientStarted call UserName#yaml#SetSchema()
 augroup END
 ```
 * Create the default config for the yaml-language-server `touch ~/.config/nvim/yaml/default.json`.
@@ -87,9 +86,6 @@ augroup END
 ```
 
 Now that LanguageServer has been configured with either of the above methods, auto-completion and validation should be working for the default yaml schemas found on the [schemastore](http://schemastore.org/api/json/catalog.json). This includes the`circleci` and `travis` schemas to name a few.
-
-## Yaml-Language-Server Schemas:
-### COMING SOON
 
 ## Examples
 * [Ansible and Yaml full neovim configuration](https://github.com/hurricanehrndz/nvim/tree/f83a8e6939e3ae9fdcf50aad3bf46293c7221a5f).
