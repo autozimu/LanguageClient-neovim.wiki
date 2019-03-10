@@ -21,7 +21,7 @@ npm i -g https://github.com/hurricanehrndz/yaml-language-server
 First you need to configure the LanguageClient:
 ```
 let g:LanguageClient_serverCommands = {
-\ 'yaml': ['yourNodeModulesDirectory/yaml-language-server/out/server/src/server.js', '--stdio']                                                                                                                                                                              
+\ 'yaml': ['node', 'yourNodeModulesDirectory/yaml-language-server/out/server/src/server.js', '--stdio']                                                                                                                                                                              
 \ }
 let g:LanguageClient_loadSettings = 1
 ```
