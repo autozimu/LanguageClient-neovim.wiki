@@ -92,6 +92,5 @@ Now that LanguageServer has been configured with either of the above methods, au
 ### COMING SOON
 
 ## Examples
-* [minimal vim example](https://gist.github.com/hurricanehrndz/fe2f0e0a7829937be556563cce14caac).
-* [Ansible and Yaml full neovim configuration](https://github.com/hurricanehrndz/nvim).
+* [Ansible and Yaml full neovim configuration](https://github.com/hurricanehrndz/nvim/tree/f83a8e6939e3ae9fdcf50aad3bf46293c7221a5f).
 
