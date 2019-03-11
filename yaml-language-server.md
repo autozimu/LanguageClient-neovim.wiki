@@ -12,7 +12,7 @@ Before proceeding ensure the following requirements have been met:
 ## Installation
 
 ```
-npm install -g redhat-developer/yaml-language-server
+npm install -g yaml-language-server
 ```
 
 ## LanguageClient Configuration
