@@ -81,7 +81,7 @@ To build the global static index, you can use experimental
   clangd-indexer -executor=all-TUs /path/to/project > index.yaml
 
 After the index is produced, you can pass it to Clangd via
-``-yaml-symbol-file``:
+``-index-file``:
 
 .. code-block:: vim
 
