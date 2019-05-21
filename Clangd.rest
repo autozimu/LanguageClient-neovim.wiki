@@ -89,6 +89,16 @@ After the index is produced, you can pass it to Clangd via
     \ 'cpp': ['clangd', '-index-file=/path/to/index.yaml',],
     \ }
 
+A project wide index may also be generated like so (assumes `compile_commands.json` in project root directory, tested on clangd v9):
+
+.. code-block:: vim
+
+ let g:LanguageClient_serverCommands = {
+  \ 'cpp': ['clangd', '-background-index',],
+  \ }
+
+Generated index files are placed under the project root.
+
 The global static index infrastructure is experimental, so please be aware that
 you might encounter some bugs. If you do, please submit a bug report to help
 make the infrastructure better.
