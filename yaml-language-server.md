@@ -121,5 +121,4 @@ Now that LanguageServer has been configured with either of the above methods, au
 
 ## Examples
 * [Ansible and Yaml full neovim configuration](https://github.com/hurricanehrndz/nvim/tree/f83a8e6939e3ae9fdcf50aad3bf46293c7221a5f)
-* [Kubernetes and Yaml inline configuration](https://github.com/andrew-vimmer/dotvim#yaml)
 
