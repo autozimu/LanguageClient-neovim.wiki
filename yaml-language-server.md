@@ -10,8 +10,10 @@ Before proceeding ensure the following requirements have been met:
 
 ## Installation
 
+The latest version of yaml-language-server (0.5.8) does not work with LanguageClient-neovim; you'll need to use version ^0.4 or submit a pull request to fix it (not sure where the problem lies).
+
 ```sh
-npm install -g yaml-language-server
+npm install -g yaml-language-server@0.4.1
 ```
 
 ## LanguageClient Configuration
