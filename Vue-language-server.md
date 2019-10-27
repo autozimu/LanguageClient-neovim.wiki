@@ -1,7 +1,8 @@
 # [Vue language server](https://github.com/vuejs/vetur/tree/master/server)
-Since vetur (provider of `vue-language-server`) does not have any wiki explaining their config for other LSPs. This documentation is a starting point to get `vls` running on LanguageClient-neovim.
+This is guide on how to integrate `vue-language-server` with LanguageClient-neovim.
 
 ## Requirements
++ nvim/vim
 + Node.js and npm
 + [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim/blob/next/INSTALL.md)
 
@@ -14,26 +15,33 @@ npm i vue-language-server -g
 ## Client Configuration
 Vue language server will provide the binary `vls` on your global `$PATH`. To get `vls` to run on any `.vue` file, add the server commands option:
 ```vim
+" .vimrc/init.vim
+
 let g:LanguageClient_serverCommands = {
     " other server commands...
     \ 'vue': ['vls'],
     \ }
 ```
-If it wasn't installed globally, you can specify the exact path of the executable by replacing `['vls']` with `['/path/to/your/vls']`.
+If not installed globally, you can specify the exact path of the executable by replacing `['vls']` with `['/path/to/your/vls']`.
+
+If all goes well then `vls` should start working once you open a `.vue` file in vim. __But in the case it does not, it will be required to provide `vls` with some default configs__. Follow the steps below to setup the server configuration.
 
 ## Server Configuration
-If all goes well then `vls` should start working once you open a `.vue` file in vim. __But in the case it does not, it will be required to provide `vls` with some default server configs__. So following that, first specify the `settings.json` by making sure to load settings in your vimrc/init.vim:
+First enable `loadSettings`.
 
 ```vim
+" .vimrc/init.vim
+
 let g:LanguageClient_loadSettings=1
 
 " Below is optional, if you want it available globally,
-" else by default settings.json will reside in you project root directory ($PROJECT_ROOT/.vim/settings.json)
+" else by default settings.json will reside in your project root directory ($PROJECT_ROOT/.vim/settings.json)
 let g:LanguageClient_settingsPath='/full/path/to/settings.json'
 ```
 
-Add default server configs to `settings.json` for `vls`:
-```json
+Then, add default configs to `settings.json`.
+```jsonc
+// settings.json
 {
     "initializationOptions": {
         "config": {
@@ -75,9 +83,6 @@ Add default server configs to `settings.json` for `vls`:
     }
 }
 ```
-
-### Future Updates
-If there are any issues or features needed in the future with `vls` I'll try and update this page as soon as I or anyone else willing to can edit this page.
 
 ## References
 + [Latest vue-language-server (vue-ls) fails to initialize](https://github.com/tomv564/LSP/issues/565)
