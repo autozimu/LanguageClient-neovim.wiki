@@ -1,0 +1,27 @@
+# PHP Language Server
+This is a guide on how to integrate a php language server with LanguageClient-neovim.
+
+## Requirements
++ nvim/vim
++ nodejs and npm
+
+## Installation
+Install language server, we use `intelephense` as the language server.
+```sh
+npm i intelephense -g
+```
+
+## Client configuration
+Next we add it to the server commands/
+```vim
+let g:LanguageClient_serverCommands = {
+    " other server commands...
+    \ 'php': ['intelephense', '--stdio'],
+    \ }
+```
+
+## Server configuration
+No server configuration needed in `settings.json` file.
+
+## References
++ [Setup example](https://github.com/autozimu/LanguageClient-neovim/issues/838)
