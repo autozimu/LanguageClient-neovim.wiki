@@ -45,7 +45,7 @@ Then, add default configs to `settings.json`.
 {
     "initializationOptions": {
         "config": {
-            "vue": {
+            "vetur": {
                 "useWorkspaceDependencies": false,
                 "validation": {
                     "template": true,
