@@ -9,7 +9,7 @@ This is guide on how to integrate `vue-language-server` with LanguageClient-neov
 ## Installation
 Install `vls` via terminal (`sudo` might be required if permission was denied):
 ```bash
-npm i vue-language-server -g
+npm i vls -g
 ```
 
 ## Client Configuration
