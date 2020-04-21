@@ -21,7 +21,15 @@ let g:LanguageClient_serverCommands = {
 ```
 
 ## Server configuration
-No server configuration needed in `settings.json` file.
+In order for the server to work properly, you may need to have this configuration in your `settings.json` file:
+```json
+{
+  "initializationOptions": {
+    "storagePath": "/tmp/intelephense"
+  }
+}
+```
+The `storagePath` value will need adjustments according to your OS.
 
 ## References
 + [Setup example](https://github.com/autozimu/LanguageClient-neovim/issues/838)
