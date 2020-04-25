@@ -3,7 +3,7 @@ This serves as a guide on how to setup a javascript or a typescript language ser
 
 # Table of Contents
 1. [Requirements](#requirements)
-2. [Method 1 - javascript-typescript-lanserver](#method-1---javascript-typescript-langserver)
+2. [Method 1 - javascript-typescript-langserver](#method-1---javascript-typescript-langserver)
     1. [Installation](#installation)
     2. [Client Configuration](#client-configuration)
     3. [Server Configuration](#server-configuration)
