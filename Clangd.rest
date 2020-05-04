@@ -26,11 +26,13 @@ For Arch Linux you can just install `Clang package
 
 Debian-based Linux distributions provide clang-tools package (e.g. `Debian package
 <https://packages.debian.org/sid/devel/clang-tools>`_ and `Ubuntu package
-<https://packages.ubuntu.com/search?keywords=clang-tools>`_):
+<https://packages.ubuntu.com/search?keywords=clang-tools>`_). Depending on the version,
+you may also need the `clangd` package (`Ubuntu Bionic package <https://packages.ubuntu.com/bionic/clangd-9>`_):
 
 .. code-block:: console
 
   apt-get install clang-tools
+  apt-get install clangd  # on some distributions
 
 Configuration
 =============
