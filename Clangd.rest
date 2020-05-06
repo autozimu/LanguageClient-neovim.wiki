@@ -14,7 +14,7 @@ macOS Homebrew:
 
 .. code-block:: console
 
-  brew install --with-toolchain llvm
+  brew install llvm
 
 For Arch Linux you can just install `Clang package
 <https://www.archlinux.org/packages/extra/x86_64/clang/>`_ which comes with
