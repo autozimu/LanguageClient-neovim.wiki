@@ -8,8 +8,16 @@ This is guide on how to integrate `vue-language-server` with LanguageClient-neov
 
 ## Installation
 Install `vls` via terminal (`sudo` might be required if permission was denied):
+
 ```bash
 npm i vls -g
+```
+
+### Install `eslint` and `eslint-plugin-vue` (optionally `eslint-prettier` for formatting)
+The language server uses `eslint-plugin-vue` and `eslint-prettier` as it's internal tools that it would depend on the project to provide. Vetur, VS Code's vue extension already provides this dependency with it, but that is not the case with `vls`, which is the bare-bones version of Vetur. However while not required and if problems persist, then you may still have to install `eslint` and `eslint-plugin-vue` inside your project root for `vls` to work properly. This is because the language server will crash if it does not find those requirements. The easy way to install these into your project would be to run the eslint init command inside your project and make sure to select Vue.js as the framework, any other selections are optional:
+
+```bash
+npx eslint --init # Follow the steps, but make sure you select Vue.js as the framework
 ```
 
 ## Client Configuration
