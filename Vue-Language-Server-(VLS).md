@@ -14,10 +14,11 @@ npm i vls -g
 ```
 
 ### Install `eslint` and `eslint-plugin-vue` (optionally `eslint-prettier` for formatting)
-The language server uses `eslint-plugin-vue` and `eslint-prettier` as it's internal tools that it would depend on the project to provide. Vetur, VS Code's vue extension already provides this dependency with it, but that is not the case with `vls`, which is the bare-bones version of Vetur. However while not required and if problems persist, then you may still have to install `eslint` and `eslint-plugin-vue` inside your project root for `vls` to work properly. This is because the language server will crash if it does not find those requirements. The easy way to install these into your project would be to run the eslint init command inside your project and make sure to select Vue.js as the framework, any other selections are optional:
+VLS is the bare-bones version of Vetur, the VS Code extension. Vetur provides `eslint`, `eslint-plugin-vue` and `eslint-prettier` alongside `vls`. While not documented properly, `vls` requires `eslint` installed in the project root or globally to provide proper LSP functionalities. The recommended way would be to install these into your project and run the eslint init command inside your project making sure to select Vue.js as the framework. 
 
 ```bash
-npx eslint --init # Follow the steps, but make sure you select Vue.js as the framework
+# Install vls globally first, then follow these steps, make sure you select Vue.js as the framework
+npx eslint --init
 ```
 
 ## Client Configuration
