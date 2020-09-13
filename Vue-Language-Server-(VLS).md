@@ -18,6 +18,7 @@ VLS is the bare-bones version of Vetur, the VS Code extension. Vetur provides `e
 
 ```bash
 # Install vls globally first, then follow these steps, make sure you select Vue.js as the framework
+# Run this command in your project directory
 npx eslint --init
 ```
 
