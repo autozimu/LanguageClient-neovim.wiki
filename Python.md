@@ -3,10 +3,14 @@ There are two options for setting up a language server with Python:
 * [pyls](https://github.com/palantir/python-language-server) - maintained by [Palantir](https://www.palantir.com/)
 
 ### MPLS
+#### Installation
 Install MPLS from the repo: https://github.com/Microsoft/python-language-server
 
-There are two AUR packages that can be found here: [1](https://aur.archlinux.org/packages/microsoft-python-language-server/) [2](https://aur.archlinux.org/packages/microsoft-python-language-server-git/). I've found that the first one doesn't really work; the second one is better. 
+If you are using Arch, there are two AUR packages that can be found here: 
+* [microsoft-python-language-server](https://aur.archlinux.org/packages/microsoft-python-language-server/)
+* [microsoft-python-language-server-git](https://aur.archlinux.org/packages/microsoft-python-language-server-git/)
 
+#### Configuration
 Add the following line to your `.vimrc`:
 ```vimL
 let g:LanguageClient_serverCommands = {
