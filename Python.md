@@ -17,13 +17,9 @@ let g:LanguageClient_serverCommands = {
 \     'python' : ['dotnet', 'exec', '<path-to-mpls-installation>/Microsoft.Python.LanguageServer.dll'],
 \ }
 ```
-MPLS needs some additional settings to work with LanguageClient so you need to modify your `settings.json`. By default, LanguageClient looks in your working directory for the `.vim/settings.json` so that configuration can be done on a per-project basis. To override this and have a global settings file, set the `g:LanguageClient_settingsPath` variable in your `.vimrc`. We will assume for the rest of this document that you set `g:LanguageClient_settingsPath = '~/.vim/LanguageClient_settings.json'` if you choose to use the global method.
+MPLS needs some additional settings to work with LanguageClient so you need to modify your `settings.json`. By default, LanguageClient looks in your working directory for the `.vim/settings.json` so that configuration can be done on a per-project basis. Users can choose to override this and have a global settings file by setting the `g:LanguageClient_settingsPath` variable in your `.vimrc`. You can set the variable to be a list of paths so that settings from all paths are combined, with preference given to paths later in the list (see `h: g:LanguageClient_settingsPath`). 
 
-While having a global file is much simpler, this leads to an issue with the typical environment based workflow in Python. Specifically, the settings for MPLS require you to specify a path to the python executable. If you use a global `settings.json` and set a global python executable, for example `/usr/bin/python`, you don't need to create a settings file for every new project directory. However, if you now enter a virtual environment and install a library, say `numpy`, which you don't have installed outside of your virtual environment, the language server will give you an `unresolved import` error. Further, completion will not be available for code from that library. 
-
-The solution is to use the default per-project `.vim/settings.json` file and set manually set the `InterpreterPath` key to the virtual environment specific python executable. There is currently no way using LanguageClient (that I'm aware of) to work around this (i.e. something like set a global settings file, check if you are in a virtual environment and accordingly update your settings file).
-
-Regardless of your choice of global or per-project basis, add the following to your settings file:
+Add the following to your `settings.json`, either in the global location or the local location for each project. If you decide to use the global location, you need to make some tweaks to be able to use MPLS inside virtual environments. See below section for virtual env setup.
 ```json
 {
   "enabled": true,
@@ -45,8 +41,19 @@ Regardless of your choice of global or per-project basis, add the following to y
   }
 }
 ```
+#### Virtual environment setup
+Put the above contents into your global settings file. Set the `InterpreterPath` value to your global python interpreter (eg `/usr/bin/python`). 
 
-The entirety of the instructions here are obtained from this issue: https://github.com/autozimu/LanguageClient-neovim/issues/633
+Now, in the project directory that you want to use virtual environment in, create a local settings file and copy the above contents in once again. Set the `InterpreterPath` value to your virtual env python interpreter (`<path-to-virtual-env>/bin/python`). 
+
+Then, set the `g:LanguageClient_settingsPath` variable in your `.vimrc` as follows, , assuming the global file is located at `~/.vim/LanguageClient_settings.json`, and the local file is located at `<project-root>/.vim/LanguageClient_settings.json`:
+```vimL
+let g:LanguageClient_settingsPath = ['~/.vim/LanguageClient_settings.json', '.vim/LanguageClient_settings.json']
+``` 
+
+This will effectively default to your global file if there is no local file in your working directory. 
+
+**NB** The majority of the instructions here are obtained from this issue: https://github.com/autozimu/LanguageClient-neovim/issues/633
 
 ### pyls
 #### Installation
