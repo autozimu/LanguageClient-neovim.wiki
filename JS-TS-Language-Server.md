@@ -5,12 +5,11 @@ This serves as a guide on how to setup a JS/TS language server for LanguageClien
 ## Requirements
 
 + Node.js and npm
++ [typescript-language-server](https://github.com/typescript-language-server/typescript-language-server)
 + [vim-javascript](https://github.com/pangloss/vim-javascript) and [vim-jsx](https://github.com/mxw/vim-jsx) (for `.js` and `.jsx` syntax support)
 + [typescript-vim](https://github.com/leafgarland/typescript-vim) and [vim-tsx](https://github.com/ianks/vim-tsx) (for `.ts` and `.tsx` syntax support)
 
-## typescript-language-server
-
-The [typescript-language-server](https://github.com/theia-ide/typescript-language-server) is provided by [Theia](https://www.theia-ide.org/) for their IDE but can be used independently due to it's conformance with the Language Server Protocol.
+## [typescript-language-server](https://github.com/typescript-language-server/typescript-language-server)
 
 ### Installation
 
@@ -31,6 +30,21 @@ let g:LanguageClient_serverCommands = {
     \ 'typescript.tsx': ['typescript-language-server', '--stdio'],
     \ }
 ```
+
+### Language Server Configuration
+
+You can configure [preferences](https://github.com/typescript-language-server/typescript-language-server#initializationoptions). E.g. place the following in `<workspace root>/.vim/settings.json`:
+
+```json
+{
+    "typescript-language-server": {
+        "preferences": {
+            "disableSuggestions": true
+        }
+    }
+}
+``` 
+
 
 ## References
 + [What to expect for code completion using Neovim](https://github.com/sourcegraph/javascript-typescript-langserver/issues/494#issuecomment-410197521)
