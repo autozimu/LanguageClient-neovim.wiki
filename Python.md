@@ -57,15 +57,19 @@ This will effectively default to your global file if there is no local file in y
 
 ### pyls
 #### Installation
-Install pyls from the repo: https://github.com/palantir/python-language-server.
+Install pyls from the repo: https://github.com/palantir/python-language-server.  
+
+pyls works by combining the functionality of several other python libraries. You will need to install those as well to use it fully. See the README in the repo to find out which python libraries you need.
 
 You can also install directly via pip:
-* `pip install pyls`
+```
+pip install pyls
+```
 
-If you are using Arch, there is a Community package that can be found here: 
-* [python-language-server](https://www.archlinux.org/packages/community/any/python-language-server/)
-
-pyls works by combining the functionality of several other python libraries. You will need to install those as well to use it fully. See the README in the repo to find out which python libraries you need. pyls works by combining the functionality of several other python libraries. You will need to install those as well to use it fully. See the README in the repo to find out which python libraries you need. 
+If you are using Arch, there is a fork available as a [Community package](https://archlinux.org/packages/community/any/python-lsp-server/) which can be installed with pacman:
+```
+sudo pacman -S python-lsp-server
+```
 
 #### Configuration
 Add the following line to your `.vimrc`:
